@@ -1,0 +1,25 @@
+# example values only, never commit real identifiers or credentials
+# config.yaml is git‑ignored; this file serves only as documentation
+
+# Hint words that appear in API error messages.  The classifier looks for any
+# of these substrings (case‑insensitive) to decide the verdict.
+message_hints:
+  version:
+    - "version too old"
+    - "minimum required version"
+    - "client version out of date"
+  binding:
+    - "account not bound"
+    - "link required"
+    - "external identity missing"
+  permission:
+    - "permission denied"
+    - "access forbidden"
+    - "insufficient rights"
+
+# Default minimum client version when the caller does not supply one.
+# Use a placeholder; real deployments should override via CLI or a real config.
+default_min_version: "0.150.0"
+
+# End of example configuration.  Replace values with those appropriate for your
+# environment and keep the file out of version control.
